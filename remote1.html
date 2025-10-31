@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ucapan Ulang Tahun</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="remote.css" />
+</head>
+<body>
+  <header>
+    <div class="navwrap">
+      <h1>Ucapan Ulang Tahun</h1>
+      <nav>
+        <a href="#foto">Foto</a>
+        <a href="#ucapan">Ucapan</a>
+        <a href="#hasil">Hasil</a>
+        <a href="#riwayat">Riwayat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="foto" class="card">
+      <h2>Foto Ulang Tahun</h2>
+      <div class="avatar">
+        <img src="images.png" alt="Foto Ulang Tahun" id="avatarImg">
+        <small>Klik untuk memperbesar</small>
+      </div>
+    </section>
+
+    <section id="ucapan" class="card">
+      <h2>Buat Ucapan</h2>
+      <form id="fanForm" novalidate>
+        <label>Nama yang Ulang Tahun
+          <input type="text" id="nama" placeholder="Misal: Dita" required>
+          <span class="hint" id="namaHint"></span>
+        </label>
+        <label>Kata-kata Ucapan
+          <textarea id="pesan" placeholder="Tulis ucapanmu di sini..." required></textarea>
+          <span class="hint" id="pesanHint"></span>
+        </label>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+
+    <section id="hasil" class="card hidden">
+      <h2>Hasil</h2>
+      <div class="greet">
+        <div class="greet-line" id="greetText"></div>
+        <div class="greet-msg" id="greetMsg"></div>
+      </div>
+    </section>
+
+    <section id="riwayat" class="card">
+      <h2>Riwayat Ucapan</h2>
+      <ul class="list" id="riwayatList"></ul>
+      <button id="clearHistory">Bersihkan Riwayat</button>
+    </section>
+  </main>
+
+  <div class="snackbar" id="snackbar"></div>
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog">
+    <img alt="">
+  </div>
+  <canvas id="confetti"></canvas>
+
+  <footer>
+    <p>&copy; 2025</p>
+  </footer>
+
+  <script src="remote.js"></script>
+</body>
+</html>
